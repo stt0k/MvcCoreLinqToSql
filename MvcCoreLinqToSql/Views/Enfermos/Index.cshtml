@@ -1,0 +1,30 @@
+﻿@model List<Enfermo>
+
+<h1>Enfermos Linq y SQL</h1>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Apellido</th>
+            <th>Direccion</th>
+            <th>Fecha_Nac</th>
+            <th>S</th>
+            <th>Nss</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (Enfermo enfermo in Model)
+        {
+            <tr>
+                <td>@enfermo.Apellido</td>
+                <td>@enfermo.Direccion</td>
+                <td>@enfermo.Fecha_Nac</td>
+                <td>@enfermo.S</td>
+                <td>@enfermo.Nss</td>
+                <td><a asp-controller="Enfermos" asp-action="Details" asp-route-inscripcion="@enfermo.Inscripcion" class="btn btn-info">Details</a></td>
+                <td><a asp-controller="Enfermos" asp-action="Delete" asp-route-inscripcion="@enfermo.Inscripcion" class="btn btn-warning">Delete</a></td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,13 @@
+﻿@model Empleado
+
+<h1 style="color:blue">Details Empleado</h1>
+
+<a asp-controller="Empleados" asp-action="Index">Back to Empleados</a>
+
+<ul class="list-group">
+    <li class="list-group-item">@Model.IdEmpleado</li>
+    <li class="list-group-item">@Model.Apellido</li>
+    <li class="list-group-item">@Model.Oficio</li>
+    <li class="list-group-item">@Model.Salario</li>
+    <li class="list-group-item">@Model.IdDepartamento</li>
+</ul>
